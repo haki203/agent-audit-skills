@@ -1,0 +1,7 @@
+interface:
+  display_name: "Audit Code AI"
+  short_description: "Audit changed code and import integrity"
+  default_prompt: "Use $audit-code-ai to audit my changed code, including imports removed by mistake or added unnecessarily."
+
+policy:
+  allow_implicit_invocation: true
