@@ -102,5 +102,7 @@ Sau khi copy, khởi động lại session rồi gọi skill (ví dụ Claude Co
 
 ## Licence & attribution
 
-- **`grill-plan`**: fork từ [`grill-with-docs`](https://github.com/mattpocock/skills) của Matt Pocock. Toàn bộ công gốc thuộc tác giả; xem [repo gốc](https://github.com/mattpocock/skills) cho licence và điều khoản.
+Repo này phát hành theo **MIT Licence** — xem file [LICENSE](./LICENSE).
+
+- **`grill-plan`**: fork từ [`grill-with-docs`](https://github.com/mattpocock/skills) của **Matt Pocock**. Toàn bộ công cho ý tưởng gốc thuộc tác giả; `CONTEXT-FORMAT.md` và `ADR-FORMAT.md` được giữ nguyên từ upstream. Theo tinh thần MIT, attribution trong README này (và block Provenance ở đầu `grill-plan/SKILL.md`) giữ lại thông báo nguồn của phần gốc.
 - **`audit-code-ai`**: skill tuỳ chỉnh.
