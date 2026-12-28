@@ -29,6 +29,12 @@ For every changed source file, compare the import block before and after the cha
 
 Report import findings in a dedicated `Import integrity` section before `Dead code`. Cite the import line and the usage, lint, type-check, or build evidence. Say `No issues found` when both removed and added imports are correct.
 
+## Mandatory check for new code comments
+
+New code comments are prohibited. In every review, including small diffs and new or untracked source files, report each introduced comment at its file and line. Include inline and block comments, documentation comments, TODOs, tool suppressions, and commented-out code. Use the language syntax and compare both versions to exclude comment markers inside literals and existing comments carried over unchanged.
+
+If a comment describes a workaround, unresolved decision, or failure, explain the underlying issue in the report and raise it with the user. If removing a directive would change tool behavior, report the consequence for discussion. Propose a resolution in the report and wait for approval before editing.
+
 ## When to use
 
 - User says "audit", "review", "check", "quality-check" on recent changes
@@ -176,6 +182,7 @@ patterns in existing files, and any documented conventions
   may need updating, not the code).
 
 ### 5. Code quality audit
+- Apply the mandatory check for new code comments above. Include every violation in the findings, even if the comment is the only issue. State the underlying problem or decision for discussion.
 - Error handling: does the new path handle every error case the
   existing path handles? List missing cases.
 - Resource leaks: unclosed streams, unreleased handles, orphaned
